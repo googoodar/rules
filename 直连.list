@@ -42,6 +42,5 @@ DOMAIN-SUFFIX,api-huacloud.com
 DOMAIN-SUFFIX,aws-agent.net
 DOMAIN-SUFFIX,apt-agent.net
 
-
-
-DOMAIN-SUFFIX,7511111.xyz
+#绿叶
+DOMAIN-SUFFIX,linkcube.dev
