@@ -49,3 +49,6 @@ DOMAIN-SUFFIX,linkcubecloud.com
 #绿叶
 DOMAIN-SUFFIX,wd-blue.com
 DOMAIN-SUFFIX,toshiba-asdf.com
+
+# 守候
+DOMAIN-SUFFIX,sntp.me
