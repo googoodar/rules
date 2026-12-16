@@ -29,6 +29,9 @@ DOMAIN,plushk1.younoyes.com
 # 入口 / 机场域名
 # ==================
 
+# bwg
+DOMAIN-SUFFIX,deishidei.me
+
 # mesl
 DOMAIN-SUFFIX,mesl.cloud
 DOMAIN-SUFFIX,911-gt3-rs.com
