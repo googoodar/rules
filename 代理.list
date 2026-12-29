@@ -1,3 +1,15 @@
 DOMAIN-SUFFIX,tju.7pzzv.us
 DOMAIN-SUFFIX,tu.djhdhs.us
+
+#YouTube播放
 DOMAIN-SUFFIX,googlevideo.com
+
+#IOS 下载
+DOMAIN,iosapps.itunes.apple.com
+DOMAIN,iosapps-ssl.itunes.apple.com
+DOMAIN,iosapps.itunes.g.aaplimg.com
+
+#IOS 更新
+DOMAIN,updates.cdn-apple.com
+DOMAIN,updates-http.cdn-apple.com
+DOMAIN,appldnld.apple.com
